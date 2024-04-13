@@ -1,0 +1,22 @@
+class Program8{
+        public static void main(String[] args){
+                int num =216985;
+                
+                while(num!=0){
+			int temp = num%10;
+			if(temp%2==1){
+			System.out.print(temp +" ");
+			
+			}
+			num/=10;
+                      
+
+
+                }
+               
+
+
+        }
+
+
+}

@@ -1,0 +1,15 @@
+class Program1{
+	public static void main(String[] args){
+		int i = 65;
+		while(i<=90){
+			System.out.print((char)i++ +" ");
+		
+		}
+	
+	
+	
+	}
+
+
+
+}
